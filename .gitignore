@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# WXT & Build Outputs
+.wxt/
+.output/
+dist/
+out/
+build/
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.suid
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swo
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+vitest.log
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Testing
+coverage/
+test-results/
+
+# TypeScript
+*.tsbuildinfo
+
+#Claude
+.claude/
